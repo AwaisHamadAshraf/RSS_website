@@ -1,11 +1,17 @@
 import { Layout } from "antd";
-import { Outlet, useOutletContext } from "react-router-dom";
+import { useLayoutEffect } from "react";
+import { Outlet, useLocation, useOutletContext } from "react-router-dom";
 import Header from "./header/Header";
 import Footer from "./footer/Footer";
 
 const { Content, Header: AntHeader,Footer:AntFooter } = Layout;
 
 const AppLayout = () => {
+  const { pathname } = useLocation();
+
+  useLayoutEffect(() => {
+    window.scrollTo({ top: 0, left: 0, behavior: "auto" });
+  }, [pathname]);
 
   return (
     <Layout style={{ minHeight: "100vh", fontFamily: "Poppins, sans-serif" }}>

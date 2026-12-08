@@ -31,8 +31,8 @@ const Footer = () => {
       </div>
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-12 gap-8 lg:gap-10 mb-12">
-          <div className="xl:col-span-4">
+        <div className="grid grid-cols-1 gap-8 md:grid-cols-[minmax(0,1fr)_auto] md:items-start lg:gap-12 mb-12">
+          <div>
             <div className="inline-flex items-center gap-3 rounded-2xl border border-white/15 bg-white/5 px-3 py-2 backdrop-blur-sm shadow-lg">
               <img src="/srs.png" alt="Remote School System" className="h-10 w-10 rounded-lg object-contain" />
               <div className="leading-none">
@@ -47,40 +47,26 @@ const Footer = () => {
 
           </div>
 
-          {footerSections.map((section, index) => (
-            <div key={index} className="xl:col-span-2 rounded-2xl border border-white/10 bg-white/5 p-5 backdrop-blur-sm hover:bg-white/10 hover:border-cyan-300/30 transition-all duration-300 hover:-translate-y-1">
-              <h3 className="font-bold text-white mb-4">{t(section.titleKey)}</h3>
-              <ul className="space-y-3">
-                {section.links.map((link, i) => (
-                  <li key={i}>
-                    <Link
-                      to={link.to}
-                      className="text-sm text-slate-300 hover:text-cyan-300 transition-colors duration-200"
-                    >
-                      {t(link.labelKey)}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
-
-          <div className="xl:col-span-4 rounded-2xl border border-white/10 bg-white/5 p-5 sm:p-6 backdrop-blur-sm hover:bg-white/10 hover:border-teal-300/30 transition-all duration-300 hover:-translate-y-1">
-            <h3 className="font-bold text-white mb-4 text-lg">{t("footer.subscribeNewsletter")}</h3>
-            <div className="flex flex-col sm:flex-row w-full gap-3 sm:gap-0">
-              <input
-                type="email"
-                placeholder={t("footer.placeholderEmail")}
-                className="flex-1 px-4 py-3 bg-slate-900/70 border border-white/15 sm:border-r-0 rounded-lg sm:rounded-r-none text-sm text-white placeholder-slate-400 focus:outline-none focus:border-cyan-300/60"
-              />
-
-              <button
-                className="bg-gradient-to-r from-teal-500 to-cyan-500 hover:from-teal-400 hover:to-cyan-400 px-7 py-3 border border-cyan-300/20 rounded-lg sm:rounded-l-none font-semibold text-sm text-white flex items-center justify-center transition-all duration-300 hover:shadow-lg hover:shadow-cyan-500/30"
-              >
-                {t("footer.join")}
-              </button>
-            </div>
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 md:w-[27rem]">
+            {footerSections.map((section, index) => (
+              <div key={index} className="rounded-2xl border border-white/10 bg-white/5 p-5 backdrop-blur-sm hover:bg-white/10 hover:border-cyan-300/30 transition-all duration-300 hover:-translate-y-1">
+                <h3 className="font-bold text-white mb-4">{t(section.titleKey)}</h3>
+                <ul className="space-y-3">
+                  {section.links.map((link, i) => (
+                    <li key={i}>
+                      <Link
+                        to={link.to}
+                        className="text-sm text-slate-300 hover:text-cyan-300 transition-colors duration-200"
+                      >
+                        {t(link.labelKey)}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
           </div>
+
         </div>
 
         <div className="border-t border-white/15 pt-8 text-center">

@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { Menu, X, Globe, Sparkles } from "lucide-react";
+import { Menu, X, Sparkles } from "lucide-react";
 import { Link, NavLink } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 
@@ -57,11 +57,6 @@ const Header = () => {
 
               {/* Right Actions */}
               <div className="flex items-center gap-3">
-                <div className="flex items-center gap-2 px-3 py-2 rounded-lg border border-white/20 bg-white/5 text-white">
-                  <Globe className="w-4 h-4 text-teal-400" />
-                  <span className="text-sm font-medium">{t("language.en")}</span>
-                </div>
-
                 {/* Login Button */}
                 <a
                   href="https://remote-school-system.vercel.app/"
@@ -138,11 +133,6 @@ const Header = () => {
 
         {/* Mobile Actions */}
         <div className="p-6 border-t border-white/10 bg-gradient-to-t from-[#0a1128] to-transparent space-y-3">
-          <div className="flex items-center justify-center gap-2 w-full px-4 py-3 border border-white/20 bg-white/5 rounded-lg text-white">
-            <Globe className="w-4 h-4 text-teal-400" />
-            <span className="text-sm font-medium">{t("language.en")}</span>
-          </div>
-
           {/* Login Button Mobile */}
           <a
             href="http://localhost:3000"

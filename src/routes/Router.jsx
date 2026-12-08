@@ -33,6 +33,18 @@ export const router = createBrowserRouter([
         element: <LazyComponent path="/about-us" />,
       },
       {
+        path: "/support",
+        element: <LazyComponent path="/support" />,
+      },
+      {
+        path: "/terms",
+        element: <LazyComponent path="/terms" />,
+      },
+      {
+        path: "/privacy",
+        element: <LazyComponent path="/privacy" />,
+      },
+      {
         path: "/roles",
         element: <LazyComponent path="/roles" />,
       },

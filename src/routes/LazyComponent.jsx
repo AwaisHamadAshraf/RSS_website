@@ -12,6 +12,9 @@ const componentMap = {
   "/demo":lazy(()=>import("../pages/demoScreen/Demo")),
   "/contact":lazy(()=>import("../pages/contact/Contact")),
   "/about-us": lazy(() => import("../pages/about/AboutUs")),
+  "/support": lazy(() => import("../pages/support/Support")),
+  "/terms": lazy(() => import("../pages/legal/Terms")),
+  "/privacy": lazy(() => import("../pages/legal/Privacy")),
   "/roles": lazy(() => import("../pages/roles/Roles")),
 };
 
