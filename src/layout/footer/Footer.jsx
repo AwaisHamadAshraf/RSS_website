@@ -9,6 +9,7 @@ const Footer = () => {
       titleKey: "footer.company",
       links: [
         { labelKey: "footer.aboutUs", to: "/about-us" },
+        { labelKey: "nav.contact", to: "/contact" },
       ],
     },
     {
@@ -44,12 +45,6 @@ const Footer = () => {
               {t("footer.tagline")}
             </p>
 
-            <div className="mt-6 flex gap-3">
-              <SocialLink to="/" icon={<FaTwitter size={16} />} />
-              <SocialLink to="/" icon={<FaFacebookF size={16} />} />
-              <SocialLink to="/" icon={<FaInstagram size={16} />} />
-              <SocialLink to="/" icon={<FaGithub size={16} />} />
-            </div>
           </div>
 
           {footerSections.map((section, index) => (

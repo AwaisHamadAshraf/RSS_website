@@ -9,8 +9,7 @@ const Header = () => {
 
   const navItems = [
     { labelKey: "nav.home", to: "/" },
-    { labelKey: "nav.aboutUs", to: "/about-us" },
-    { labelKey: "nav.demo", to: "/demo" },
+    { labelKey: "nav.aboutUs", to: "/about-us" }, 
     { labelKey: "nav.contact", to: "/contact" },
   ];
 
@@ -65,7 +64,7 @@ const Header = () => {
 
                 {/* Login Button */}
                 <a
-                  href="http://localhost:3000"
+                  href="https://remote-school-system.vercel.app/"
                   target="_blank"
                   rel="noreferrer"
                   className="px-4 py-2 rounded-lg border border-white/20 text-white/80 hover:text-white hover:bg-white/10 hover:border-white/40 text-sm font-semibold transition-all duration-300"

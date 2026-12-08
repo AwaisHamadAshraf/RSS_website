@@ -91,21 +91,21 @@ const StatsSection = () => {
   const { t } = useTranslation();
   const stats = [
     { 
-      end: 5, 
-      suffix: "M+", 
+      end: 1, 
+      suffix: "k+", 
       labelKey: "stats.studentsServed", 
       icon: Users,
       bgGradient: "bg-gradient-to-br from-teal-500 to-cyan-600"
     },
     { 
-      end: 12000, 
+      end: 5, 
       suffix: "+", 
       labelKey: "stats.schools",
       icon: Globe,
       bgGradient: "bg-gradient-to-br from-cyan-500 to-blue-600"
     },
     { 
-      end: 45, 
+      end: 2, 
       suffix: "+", 
       labelKey: "stats.countries",
       icon: TrendingUp,

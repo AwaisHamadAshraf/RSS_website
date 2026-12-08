@@ -14,7 +14,6 @@ const Home = () => {
         <StatsSection/>
         <PortalsSection/>
         <AnalyticsSection/>
-        <MobileAppsSection/>
         <FAQSection/>
         <SecuritySection/>
         <CTASection/>

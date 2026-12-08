@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { ChevronDown, ChevronUp, HelpCircle } from "lucide-react";
+import { Link } from "react-router-dom";
 
 const FAQItem = ({ question, answer, isOpen, onClick, index }) => {
   return (
@@ -106,10 +107,10 @@ const FAQSection = () => {
         {/* Footer CTA */}
         <div className="text-center mt-14">
           <p className="text-white/80 mb-6 text-lg font-semibold">Still have questions?</p>
-          <button className="inline-flex items-center gap-3 px-10 py-4 rounded-xl font-bold text-white bg-gradient-to-r from-teal-500 via-cyan-500 to-blue-500 hover:from-teal-400 hover:via-cyan-400 hover:to-blue-400 transition-all duration-300 transform hover:scale-110 hover:-translate-y-2 text-lg shadow-2xl hover:shadow-teal-500/50 drop-shadow-lg">
+          <Link to="/contact" className="inline-flex items-center gap-3 px-10 py-4 rounded-xl font-bold text-white bg-gradient-to-r from-teal-500 via-cyan-500 to-blue-500 hover:from-teal-400 hover:via-cyan-400 hover:to-blue-400 transition-all duration-300 transform hover:scale-110 hover:-translate-y-2 text-lg shadow-2xl hover:shadow-teal-500/50 drop-shadow-lg">
             <HelpCircle className="w-5 h-5" />
             Contact our support team
-          </button>
+          </Link>
         </div>
       </div>
     </section>

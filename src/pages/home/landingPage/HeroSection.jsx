@@ -39,7 +39,7 @@ const HeroSection = () => {
             <div className="pt-6 flex flex-wrap items-center gap-6 text-sm">
               <div className="flex items-center gap-2 bg-teal-500/15 px-4 py-2 rounded-lg border border-teal-400/40">
                 <div className="w-3 h-3 bg-teal-300 rounded-full" style={{ animation: "pulse 2s ease-in-out infinite" }} />
-                <span className="text-teal-100 font-semibold">Trusted by 10K+ Schools</span>
+                <span className="text-teal-100 font-semibold">Trusted by recognized Schools</span>
               </div>
               <div className="flex items-center gap-2 bg-cyan-500/15 px-4 py-2 rounded-lg border border-cyan-400/40">
                 <div className="w-3 h-3 bg-cyan-300 rounded-full" style={{ animation: "pulse 2s ease-in-out infinite 0.5s" }} />

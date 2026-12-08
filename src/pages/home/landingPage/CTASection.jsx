@@ -40,7 +40,7 @@ const CTASection = () => {
             <Users className="w-5 h-5 text-cyan-300 group-hover:text-cyan-200 drop-shadow-lg transition-colors" />
             <div className="text-left">
               <div className="text-white/60 font-semibold text-xs">Active Users</div>
-              <div className="text-lg font-black text-white drop-shadow-md">10K+</div>
+              <div className="text-lg font-black text-white drop-shadow-md">1K+</div>
             </div>
           </div>
           <div className="group flex items-center justify-center gap-3 p-3 bg-white/5 hover:bg-white/10 rounded-lg border border-white/10 hover:border-white/30 transition-all duration-300 transform hover:scale-105 hover:-translate-y-0.5 cursor-pointer">
@@ -58,7 +58,7 @@ const CTASection = () => {
         {/* Trust indicators */}
         <div className="space-y-3">
           <p className="text-white/80 text-sm font-semibold drop-shadow-md">Trusted by leading educational institutions worldwide</p>
-          <div className="flex items-center justify-center gap-4 flex-wrap justify-center">
+          <div className="flex items-center justify-center gap-4 flex-wrap">
             <div className="group flex items-center gap-2 px-3 py-1 bg-white/5 hover:bg-white/10 rounded-lg border border-white/10 hover:border-white/30 transition-all cursor-pointer transform hover:scale-105">
               <div className="text-yellow-300 text-sm">⭐</div>
               <span className="text-white font-bold text-xs">4.9/5 Rating</span>

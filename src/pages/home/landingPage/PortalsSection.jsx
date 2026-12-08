@@ -2,7 +2,7 @@ import React from "react";
 import { useTranslation } from "react-i18next";
 import { Users, BookOpen, GraduationCap, Heart, Shield, DollarSign, School, Crown, ArrowRight } from "lucide-react";
 
-const PORTAL_LINK = "http://localhost:3000";
+const PORTAL_LINK = "https://remote-school-system.vercel.app/";
 
 const PortalCard = ({ icon: Icon, title, bgGradient, textColor, index }) => {
   return (
@@ -39,7 +39,7 @@ const PortalsSection = () => {
     { icon: BookOpen, titleKey: "portals.studentPortal", bgGradient: "bg-gradient-to-br from-orange-500 via-orange-600 to-red-700" },
     { icon: GraduationCap, titleKey: "portals.teacherPortal", bgGradient: "bg-gradient-to-br from-blue-500 via-cyan-600 to-teal-700" },
     { icon: Heart, titleKey: "portals.nursePortal", bgGradient: "bg-gradient-to-br from-red-500 via-pink-600 to-rose-700" },
-    { icon: Shield, titleKey: "portals.athletePortal", bgGradient: "bg-gradient-to-br from-purple-500 via-purple-600 to-indigo-700" },
+    { icon: Shield, titleKey: "Secretaries Portal", bgGradient: "bg-gradient-to-br from-purple-500 via-purple-600 to-indigo-700" },
     { icon: DollarSign, titleKey: "portals.clubsHonorRoll", bgGradient: "bg-gradient-to-br from-amber-500 via-orange-600 to-yellow-700" },
     { icon: School, titleKey: "portals.adminPortal", bgGradient: "bg-gradient-to-br from-emerald-500 via-teal-600 to-cyan-700" },
     { icon: Crown, titleKey: "portals.superAdmin", bgGradient: "bg-gradient-to-br from-violet-500 via-purple-600 to-indigo-700" },
